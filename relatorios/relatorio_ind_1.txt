@@ -1,0 +1,4 @@
+Relatorio - Industria: marcosODS (ID 1)
+Total de registros encontrados: 2
+Total de residuos (soma): 5000.00
+Total de custos (soma): R$ 6000000.00
